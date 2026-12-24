@@ -1,0 +1,13 @@
+5017 seeds x 2 generators x 1005 starting positions searched
+largest |correlation| found (1 would be an exact a + b * draw match):
+ generator seed start       r
+     rnorm  353   411 -0.3922
+     rnorm 2211   869 -0.3645
+     runif 2017   557 -0.3606
+     rnorm 3827   347 -0.3554
+     runif 4639    27 -0.3534
+     rnorm 2574    83 -0.3506
+     rnorm 2500   217  0.3480
+     runif 2031    38 -0.3462
+     runif 4604   762 -0.3448
+     rnorm  819   857 -0.3435
